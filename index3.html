@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <!-- TABELA -->
+  <table border="1">
+    <tr>
+      <td>linha 1 - coluna 1</td>
+      <td>linha 1 - coluna 2</td>
+    </tr>  
+    <tr>
+      <td>linha 2 - coluna 1</td>
+      <td>linha 2 - coluna 2</td>
+    </tr>
+  </table>
+
+  <br>
+
+  <!-- VÍDEO -->
+  <video src="./videos/luan.mp4" controls width="300"></video>
+
+  <br><br>
+
+  <!-- FORMULÁRIO -->
+  <form action="/pagina-processa-dados-do-form" method="post">
+
+    <label>Username:</label>
+    <input type="text" name="username"><br><br>
+
+    <label>Senha:</label>
+    <input type="password" name="senha"><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email"><br><br>
+
+    <label>URL:</label>
+    <input type="https://www.google.com/?zx=1777036885008" name="site"><br><br>
+
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome"><br><br>
+
+    <label for="msg">Mensagem:</label><br>
+    <textarea id="msg" name="mensagem"></textarea><br><br>
+
+    <button type="submit">Enviar</button>
+
+  </form>
+  <h1>FRUTAS</h1>
+  <input list="frutas" name="fruta" />
+  <datalist id="frutas">
+    <select name="selecione uma fruta" id="fruta-select"></select>
+    <option value="Maçã">
+    <option value="Banana">
+    <option value="Laranja">
+      <option value="Uva">
+       <option value="Abacaxi">
+        <option value="Melancia">
+          <option value="morango">
+  </datalist>
+  <button type="button">
+    <img src="fruta.jpg" alt="Fruta" width="50px">
+  </button>
+
+</body>
+</html>

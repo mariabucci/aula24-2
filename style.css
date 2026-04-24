@@ -1,0 +1,61 @@
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin: 0;
+  padding: 15px;
+  background-color: #eee6ff;
+}
+
+header {
+  background-image: linear-gradient(#593d95, #000000);
+  color: #eee6ff;
+  text-align: center;
+  padding: 17px;
+}
+
+
+
+.galeria {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Horizontais */
+.horizontal img {
+  width: 300px;
+  height: 500px;
+  object-fit: cover;
+}
+
+/* Verticais */
+.vertical img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Mosaico */
+
+
+.mosaico img {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+}
+
+form {
+  color: #11350e;
+  max-width: 10%;
+}
+  input {
+    width: 200%;
+    padding: 10%;
+    margin-bottom: 8%;
+  }
+   button{
+    background-color: #593d95;
+    color: rgb(255, 255, 255);
+    padding: 20px 40px;
+  }
